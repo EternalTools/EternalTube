@@ -10,15 +10,24 @@
 
 🇧🇷 **[Leia em português](README.pt-BR.md)**
 
+<!-- imagens -->
+<p align="center">
+  <img src="docs/en/demo.gif" alt="EternalTube downloads the videos and shows how much of the channel is saved" width="760">
+</p>
+
+<p align="center">
+  <a href="docs/en/canais.png"><img src="docs/en/canais.png" alt="How much of a channel is already saved" title="How much of a channel is already saved" width="380"></a>
+  <a href="docs/en/baixar.png"><img src="docs/en/baixar.png" alt="Downloaded, each one with its page" title="Downloaded, each one with its page" width="380"></a>
+</p>
+
+<sub>In the pictures: a sample channel with <i>A Trip to the Moon</i> (Georges Méliès, 1902), in the public domain.</sub>
+<!-- /imagens -->
+
 Part of the **EternalTools** family. The interface is available in English and Portuguese (bottom bar).
 
 **New in 1.3:** downloads from other sites supported by yt-dlp (BBC iPlayer, Vimeo…), a subtitle choice (none / uploaded / uploaded + YouTube's original-language automatic captions — embedded in the MKV without re-encoding and kept next to it as delivered; BBC TTML is embedded as SRT and the original kept), and a **Connection…** dialog to give yt-dlp a VPN proxy (SOCKS5/HTTP) with a "check the country" button — a VPN browser extension does not cover yt-dlp.
 
 **New in 1.2:** every video you download with "Send to Ambário" ticked is sent automatically (videos already in your folders only when you ask) to **Ambário**, the EternalTools music-video archive (as a hard link, with thumbnail, subtitles, chapters as time markers and the saved YouTube page).
-
-<p align="center">
-  <img src="docs/canais.png" alt="Channels tab" width="760">
-</p>
 
 ## What is saved for each video
 

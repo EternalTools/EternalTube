@@ -10,11 +10,20 @@
 
 🇺🇸 **[Read in English](README.md)**
 
-Da família **EternalTools** (EternalDub, EternalCut, EternalFanEdit, EternalRemux, EternalSite, EternalAcervo).
+<!-- imagens -->
+<p align="center">
+  <img src="docs/demo.gif" alt="O EternalTube baixa os vídeos e mostra quanto do canal já foi salvo" width="760">
+</p>
 
 <p align="center">
-  <img src="docs/canais.png" alt="Aba Canais" width="760">
+  <a href="docs/canais.png"><img src="docs/canais.png" alt="Quanto de um canal já foi salvo" title="Quanto de um canal já foi salvo" width="380"></a>
+  <a href="docs/baixar.png"><img src="docs/baixar.png" alt="Baixados, com a página de cada um" title="Baixados, com a página de cada um" width="380"></a>
 </p>
+
+<sub>Nas imagens: um canal de exemplo com <i>Viagem à Lua</i> (Georges Méliès, 1902), em domínio público.</sub>
+<!-- /imagens -->
+
+Da família **EternalTools** (EternalDub, EternalCut, EternalFanEdit, EternalRemux, EternalSite, EternalAcervo).
 
 **Idioma:** português ou inglês, na barra de baixo. A escolha vale para todas as ferramentas EternalTools (o EternalDub e o EternalSite têm a opção deles).
 
