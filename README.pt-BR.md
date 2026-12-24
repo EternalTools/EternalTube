@@ -6,6 +6,8 @@
 
 > Baixa vídeos do YouTube (e de outros sites, como a BBC iPlayer) na maior qualidade, sem recodificar (o melhor vídeo e o melhor áudio originais num MKV), guarda junto a página do vídeo em HTML e TIFF, os metadados completos e a lista SHA-256, e mostra quanto de cada canal — ou de uma pesquisa dentro dele — você já salvou.
 
+**⬇️ O jeito mais fácil:** baixe o **[EternalTools-Instalador.exe](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe)**, abra e clique em **Instalar** no EternalTube. Ele cuida do FFmpeg e das atualizações, e não precisa de Python. Se o Windows avisar, clique em **Mais informações ▸ Executar assim mesmo**. [Conheça o EternalTools](https://github.com/EternalTools/EternalTools).
+
 🇺🇸 **[Read in English](README.md)**
 
 Da família **EternalTools** (EternalDub, EternalCut, EternalFanEdit, EternalRemux, EternalSite, EternalAcervo).
@@ -93,9 +95,9 @@ A lista do canal só diz “há 10 anos”; as **datas exatas** dos vídeos da p
 
 ## Como usar
 
-1. Instale o [Python 3](https://www.python.org/downloads/) marcando **“Add python.exe to PATH”** e o FFmpeg (`winget install Gyan.FFmpeg`).
-2. Abra o **`Iniciar_EternalTube.bat`** (ou pelo EternalTools). Na primeira vez ele instala o que falta: PySide6 6.12.0, Pillow e o yt-dlp.
-3. Na barra de baixo aparecem o yt-dlp, o JavaScript que ele usa para o YouTube (Deno, Node ou Bun) e o FFmpeg. Sem JavaScript, o botão **Instalar o Deno** resolve. Quando o YouTube muda e algo para de funcionar, use **Atualizar o yt-dlp**.
+1. Instale e abra pelo EternalTools (o mais fácil) e pule para o passo 3. Pelo código: instale o [Python 3](https://www.python.org/downloads/) marcando **“Add python.exe to PATH”** e o FFmpeg (`winget install Gyan.FFmpeg`).
+2. Abra o **`Iniciar_EternalTube.bat`**. Na primeira vez ele instala o que falta: PySide6 6.12.0, Pillow e o yt-dlp.
+3. Na barra de baixo aparecem o yt-dlp, o JavaScript que ele usa para o YouTube (Deno, Node ou Bun) e o FFmpeg. No programa pronto, clique em **Instalar o yt-dlp** na primeira vez. Sem JavaScript, o botão **Instalar o Deno** resolve. Quando o YouTube muda e algo para de funcionar, use **Atualizar o yt-dlp**.
 4. Aba **Baixar**: cole o link (vídeo, vários, ou uma playlist) e escolha a pasta. Aba **Canais**: escreva o canal e a pesquisa e clique em **Analisar**; em **Pastas…** adicione as pastas onde você já guardava vídeos.
 
 Para gerar o `.exe`: `Gerar_EXE.bat` (o yt-dlp fica fora do `.exe` e é instalado pelo botão **Instalar o yt-dlp**, para poder ser atualizado).

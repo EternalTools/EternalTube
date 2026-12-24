@@ -6,6 +6,8 @@
 
 > Downloads YouTube videos at the highest quality without re-encoding (the best original video and audio in an MKV), keeps the video's page as HTML and TIFF, the full metadata and a SHA-256 list next to it, and shows how much of each channel — or of a search inside it — you have already saved.
 
+**⬇️ The easiest way:** download **[EternalTools-Instalador.exe](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe)**, open it and click **Install** on EternalTube. It takes care of FFmpeg and updates, with no Python needed. If Windows warns you, click **More info ▸ Run anyway**. [About EternalTools](https://github.com/EternalTools/EternalTools).
+
 🇧🇷 **[Leia em português](README.pt-BR.md)**
 
 Part of the **EternalTools** family. The interface is available in English and Portuguese (bottom bar).
@@ -41,7 +43,7 @@ Channel\
 
 ## Usage
 
-Install [Python 3](https://www.python.org/downloads/) (“Add python.exe to PATH”) and FFmpeg (`winget install Gyan.FFmpeg`), then run `Iniciar_EternalTube.bat`. Use **Atualizar o yt-dlp** when YouTube changes something; **Instalar o Deno** if no JavaScript runtime is found.
+The easiest way is EternalTools (link above). From source: install [Python 3](https://www.python.org/downloads/) (“Add python.exe to PATH”) and FFmpeg (`winget install Gyan.FFmpeg`), then run `Iniciar_EternalTube.bat`. Use **Atualizar o yt-dlp** when YouTube changes something; **Instalar o Deno** if no JavaScript runtime is found.
 
 Tests: `python -m unittest discover -s tests -t .` (offline; a fake yt-dlp plus one test with the real yt-dlp against a local server).
 
